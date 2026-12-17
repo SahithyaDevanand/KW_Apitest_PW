@@ -1,0 +1,26 @@
+{
+  "api_endpoint": "",
+  "api_tool_endpoint": "",
+  "api_insights_endpoint": "",
+  "api_key": "",
+  "authType": "azure",
+  "auth": {
+    "clientId": "",
+    "authority": "https://login.microsoftonline.com/<tenant-id>",
+    "scopes": [
+      "api://<client-id>/access_as_user"
+    ]
+  },
+  "timeout_ms": 30000,
+  "samples_bucket": "kw-samples",
+  "storage_account": "",
+  "samples_object_prefix": {
+    "ClaimsOperations": "ClaimsOperations/TestScenario1/"
+  },
+  "ve_samples_object_prefix": {
+    "ClaimsOperations": "ClaimsOperations/TestScenario2/"
+  },
+  "review_samples_object_prefix": {
+    "ClaimsOperations": "ClaimsOperations/TestScenario3/"
+  }
+}

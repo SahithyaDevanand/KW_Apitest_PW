@@ -1,0 +1,19 @@
+node_modules/
+reports/
+allure-results/
+allure-report/
+.auth/
+*.log
+.idea/
+.vscode/
+*.iml
+# Real environment configs (they hold the API key) stay on the tester's computer. Only the templates are committed.
+config/*.json
+!config/*.template.json
+# Leftovers of the earlier Java version
+target/
+.allure/
+features/generated/
+scenarios/~$*
+test-data/sql/ready/
+backup/

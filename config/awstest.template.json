@@ -1,0 +1,22 @@
+{
+  "api_endpoint": "https://<id>.execute-api.<region>.amazonaws.com/prod/orchestrator",
+  "api_tool_endpoint": "https://<id>.execute-api.<region>.amazonaws.com/prod/kwtools",
+  "api_insights_endpoint": "",
+  "api_key": "",
+  "authType": "aws",
+  "auth": {
+    "clientId": "",
+    "authority": "https://login.microsoftonline.com/<tenant-id>",
+    "scopes": [
+      "api://<client-id>/access_as_user"
+    ]
+  },
+  "region": "us-west-2",
+  "aws_profile": "",
+  "samples_bucket": "",
+  "timeout_ms": 30000,
+  "samples_object": {
+    "ClaimsOperations": "<folder/APITEST-01.pdf>",
+    "_default": "<folder/APITEST-01.pdf>"
+  }
+}
